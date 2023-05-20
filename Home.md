@@ -1,10 +1,10 @@
 # ChatGPT Chrome Extensions Wiki
 
-Welcome to the Wiki for the ChatGPT Chrome Extensions repository! This repository consists of various browser extensions that aim to enhance the functionality of the ChatGPT web application. Inspired by the [@automatemylife00](https://www.youtube.com/@automatemylife00) YouTube channel, all extensions in this repository have been designed for Chrome-based browsers.
+Welcome to the Wiki for the ChatGPT Chrome Extensions repository! This repository consists of various browser extensions that aim to enhance the functionality of the ChatGPT web application. Inspired by the [@automatemylife00](https://www.youtube.com/@automatemylife00) YouTube channel, all extensions in this repository have been designed and tested for Chrome-based browsers.
 
 ## Overview
 
-The ChatGPT Enhancement Extensions repository hosts a collection of browser extensions, each offering unique functionality to augment the capabilities of the ChatGPT web application. Each extension is organized into its own directory with its own set of files and related documentation.
+The ChatGPT Chrome Extensions repository hosts a collection of browser extensions, each offering unique functionality to augment the capabilities of the ChatGPT web application. Each extension is organized into its own directory with its own set of files and related documentation.
 
 ## Available Extensions
 
@@ -12,7 +12,7 @@ The ChatGPT Enhancement Extensions repository hosts a collection of browser exte
 - This extension adds a file upload button to the ChatGPT webpage. Users can upload files in various formats, and the content of these files is chunked and sent to ChatGPT for processing in multiple parts. 
 - For more information, check out the [ChatGPT File Upload Extension README](https://github.com/eca-kubi/ChatGPT-Chrome-Extensions/blob/master/ChatGPTFileUploaderChromeExtension/README.md).
 
-<!-- More extensions loading... -->
+<!-- Add information about other extensions here -->
 
 ## Installation
 
@@ -22,9 +22,13 @@ To install any of these extensions:
 2. Navigate to the specific extension's directory.
 3. Load the extension into your Chrome-based browser by going to the extensions page (`chrome://extensions`), enabling "Developer mode", and selecting "Load unpacked" extension. Choose the folder of the extension you want to install.
 
+## Testing
+
+These extensions have been designed and tested with Chrome-based browsers. While they may work with other browsers, compatibility is not guaranteed. We encourage community members to help us expand our testing scope.
+
 ## Contributing
 
-Contributions to the ChatGPT Enhancement Extensions repository are welcome! If you have an idea for a new extension or an improvement for an existing one, feel free to open an issue or create a pull request. Please ensure that your contributions are properly documented.
+Contributions to the ChatGPT Chrome Extensions repository are welcome! If you have an idea for a new extension, an improvement for an existing one, or can help with testing, feel free to open an issue or create a pull request. Please ensure that your contributions are properly documented.
 
 ## Acknowledgement
 
